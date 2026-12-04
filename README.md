@@ -64,7 +64,7 @@ npm run dev
 ```
 
 ### 网页运行（含 ngrok）
-#解压传智杯文件夹中的 ngrok 压缩包，并将解压后 ngrok 所在目录添加到系统环境变量中。
+#解压传智杯文件夹中的 ngrok 压缩包，并将解压后的ngrok.exe文件放在D:\ngrok\目录下。
 ```bash
 npm run public
 #访问网址(示例)：https://elenora-unfatigued-rae.ngrok-free.dev以终端显示的🌐 公网（任意设备）：一行为准
