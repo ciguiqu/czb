@@ -54,7 +54,8 @@ SENDER_EMAIL=             # QQ 邮箱 SMTP
 SENDER_AUTH_CODE=
 JWT_SECRET=
 ```
-
+### 数据库
+-将传智杯文件夹下的数据库文件夹下的文件移动到项目的data目录。
 
 ### 本地运行
 
