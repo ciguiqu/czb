@@ -40,7 +40,6 @@ npm install
 ### 环境变量
 
 ```bash
-# 2.将传智杯比赛文件夹中的.env.example文件移动到项目同一目录下，复制环境变量并填入密钥
 cp .env.example .env
 ```
 #环境变量填入
