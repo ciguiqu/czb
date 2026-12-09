@@ -31,7 +31,7 @@
 - npm
 
 ### 安装
-#下载传智杯文件夹下的node-v24.21.0-x64安装包，一步步next（更换一下安装位置就可以）
+#下载传智杯比赛文件夹下的node-v24.21.0-x64安装包，一步步next（更换一下安装位置就可以）
 ```bash
 npm install
 ```
@@ -40,7 +40,7 @@ npm install
 ### 环境变量
 
 ```bash
-# 2.将传智杯文件夹中的.env.example文件移动到项目同一目录下，复制环境变量并填入密钥
+# 2.将传智杯比赛文件夹中的.env.example文件移动到项目同一目录下，复制环境变量并填入密钥
 cp .env.example .env
 ```
 #环境变量填入
@@ -55,7 +55,7 @@ SENDER_AUTH_CODE=
 JWT_SECRET=
 ```
 ### 数据库
--将传智杯文件夹下的数据库文件夹下的文件移动到项目的data目录中。
+-将传智杯比赛文件夹下的数据库文件夹下的文件移动到项目的data目录中。
 
 ### 本地运行
 
@@ -65,7 +65,7 @@ npm run dev
 ```
 
 ### 网页运行（含 ngrok）
-#解压传智杯文件夹中的 ngrok 压缩包，并将解压后的ngrok.exe文件放在D:\ngrok\目录下并添加到系统环境变量中。
+#解压传智杯比赛文件夹中的 ngrok 压缩包，并将解压后的ngrok.exe文件放在D:\ngrok\目录下并添加到系统环境变量中。
 ```bash
 npm run public
 #访问网址(示例)：https://elenora-unfatigued-rae.ngrok-free.dev以终端显示的🌐 公网（任意设备）：一行为准
